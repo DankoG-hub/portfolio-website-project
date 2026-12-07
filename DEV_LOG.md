@@ -392,3 +392,30 @@ The next working session will begin with Analytics coverage and consent testing,
 - Develop a reusable GIS social media template.
 - Connect project content with portfolio case studies.
 - Monitor engagement, website visits and enquiries.
+
+### 07 December 2026 — Client Acquisition Strategy Exploration
+
+Explored a more personalised approach to acquiring new
+clients through business-specific digital demonstrations
+and direct outreach.
+
+#### Proposed Strategy
+- Identify businesses with opportunities for website
+  improvements or digital service integration.
+- Review their existing online presence and customer journey.
+- Develop small, tailored demonstration projects addressing
+  identified business needs.
+- Host interactive demonstrations for prospective clients.
+- Prepare concise business proposals explaining the
+  proposed improvements and their practical value.
+- Explore physical business cards with QR codes linking
+  directly to the demonstration or GIS portfolio.
+- Combine online outreach with in-person introductions.
+
+#### Marketing
+- Continue developing the GIS project showcase strategy.
+- Prepare project-focused content for Instagram and LinkedIn.
+- Highlight development processes, functionality and
+  practical business solutions.
+
+Status: Conceptual planning.
