@@ -460,3 +460,29 @@ Today's focus was on evaluating the current Goluza Interface Studio website, ide
 
 **Status:** Strategic planning and feature evaluation.
 **Implementation:** Pending.
+
+
+## 2026-12-29 — Website Audit & SEO Optimisation Planning
+
+**Development focus:** Website maintenance, functionality, SEO and conversational AI improvements.
+
+Identified the need for a comprehensive technical review of the Goluza Interface Studio website to improve functionality, search visibility and overall user experience.
+
+### Planned Improvements
+
+- Investigate and resolve the non-functional Cal.com booking button.
+- Conduct an overall HTML, CSS and JavaScript code review.
+- Review current SEO practices, metadata, semantic HTML and heading structure.
+- Audit image alt attributes, image optimisation and accessibility.
+- Review Google Search Console, indexing status, sitemap, robots.txt and structured data.
+- Evaluate website performance, mobile responsiveness and Core Web Vitals.
+- Review and improve the existing AI chatbot, including its functionality, conversational experience and business-specific knowledge.
+- Identify additional opportunities to improve organic search visibility and client conversions.
+
+**Objective:** Improve website reliability, accessibility, search engine discoverability and client engagement.
+
+**Session outcome:** Maintenance requirements identified and technical audit planned.
+
+**Technical changes:** Pending implementation.
+
+---
